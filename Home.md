@@ -8,4 +8,5 @@ This guide explains how the engine works. This guide is meant for contributors w
     - [Getting Started](Getting-Started)
     - [Scene System](Scene-System)
     - [Game Items](Game-Items)
+- [Extensible Render Pipeline]()
 - [Internal Overview]()
