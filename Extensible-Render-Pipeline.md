@@ -1,0 +1,1 @@
+The Extensible Render Pipeline is a system that allows for custom render pipelines and shaders (ERP). The ERP was introduced in Pre-Release 4. The ERP allows developers to add on to the engine and create custom pipelines for their needs.
