@@ -5,7 +5,7 @@ Pipelines controls the way objects are sent to the GPU for rendering at the low 
 
 Pipelines require the use of low or mid level API. It is also possible to use the OpenGL API directly in a pipeline for custom controls.
 
-### [Custom Pipelines]()
+### [Custom Pipelines](custom-pipelines)
 
 # Shaders
 Shaders control how the objects are rendered on the GPU. All shaders are written in GLSL. There are three default shaders in the engine: Standard, Chunk, and Particle. A shader and pipeline rely on each other, therefore, a shader must be compatible with a pipeline in order to work. The engine has three different shader formats that can be used. You can view each format on their own page:  
